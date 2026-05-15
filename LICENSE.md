@@ -1,4 +1,4 @@
-
+TunnelBear updated Extension: 24/7-support & DNS-leak-protection is the best TunnelBear extension, featuring 24/7-support and DNS-leak-protection. Secure, fast, and optimized for
 
 
 
